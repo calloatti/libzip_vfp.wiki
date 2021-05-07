@@ -61,4 +61,4 @@ To close the zip file:
 
 	m.ozip.zipclose()
 
-You can reuse the ozip object to open another zip file, it will close the previously opened zip file if one was open.
+You can reuse the ozip object to open another zip file, it will close the previously opened zip file if one is open.
