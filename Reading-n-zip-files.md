@@ -8,11 +8,11 @@ This can be used when you have to process more than one file reusing the same _l
 
 	scan
 
-		m.ozip.openfile(table1.field1)
+		m.ozip.zipopenfile(table1.field1)
 
 		* do something
 
-		m.ozip.close()
+		m.ozip.zipclose()
 
 	endscan
 
