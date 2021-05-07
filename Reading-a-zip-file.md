@@ -18,7 +18,7 @@ To retrieve the rest of the properties for an entry with index n, you need to ca
 
 If you want to retrieve the properties of all the entries in the zip file:
 
-	m.ozip.zipentrygetstats(n)
+	m.ozip.zipentrygetstats()
 
 This is done this way because retrieving the properties for all the entries takes time.
 
