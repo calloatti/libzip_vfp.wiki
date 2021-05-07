@@ -22,7 +22,7 @@ If you want to retrieve the properties of all the entries in the zip file:
 
 This is done this way because retrieving the properties for all the entries takes time.
 
-To extract one of the entries to disk (outpath is the target name of the file on disk:
+To extract one of the entries to disk (outpath is the target name of the file on disk):
 
 	m.ozip.zipentrytofile(m.lnx, m.outpath)
 
