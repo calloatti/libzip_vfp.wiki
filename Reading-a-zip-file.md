@@ -1,3 +1,4 @@
+Note: all entry names in the zip file use "/" instead of "\". All FoxPro functions dealing with paths accept "/" in paths or filenames.
 
 	m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
 
@@ -18,6 +19,21 @@ If you want to retrieve the properties of all the entries in the zip file:
 	m.ozip.zipentrygetstats()
 
 This is done this way because retrieving the properties for all the entries takes time.
+
+The list of properties for an entry and their default values are:
+
+	evalidfields		= 0		which fields have valid values
+	ename			= ''		name of the file/directory
+	eindex			= 0		index within archive
+	esize			= 0		size of file (uncompressed)
+	ecompressedsize		= 0		size of file (compressed)
+	edatetime		= {//::}	modification datetime
+	ecrc			= 0		crc of file data
+	ecompressionmethod	= 0		compression method used
+	eencryptionmethod	= 0		encryption method used
+	eflags			= 0		reserved for future use
+	eisdirectory		= 0		1: entry is a directory
+	epath			= ''		when opening a zip file, justfname(zipfilename) + '/' + ename
 
 To extract one of the entries to disk (outpath is the target name of the file on disk):
 
