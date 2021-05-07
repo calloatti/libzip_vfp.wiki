@@ -1,4 +1,4 @@
 Welcome to the libzip_vfp wiki!
 
 
-[Wiki](wiki/home)
+[Reading-a-zip-file](../Reading-a-zip-file)
