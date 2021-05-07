@@ -1,12 +1,22 @@
-Reading a zip file
+# Reading a zip file
 
-m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
+`m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])`
 
-Parameters
+### Parameters
 
 zipfilename: Name of the zip file on disk
+
 zippasword: Password of the zip file (optional)
 
-Return value
+### Return value
 
 Returns a _libzip object
+
+### Remarks
+
+When the _libzip object is destroyed, the zipfile is closed.
+
+To create a _libzip object without opening a file:
+
+`m.ozip = _libzipopenfile()`
+
