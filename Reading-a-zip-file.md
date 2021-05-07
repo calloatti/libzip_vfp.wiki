@@ -24,7 +24,7 @@ This is done this way because retrieving the properties for all the entries take
 
 To extract one of the entries to disk (outpath is the target name of the file on disk):
 
-	m.ozip.zipentrytofile(m.lnx, m.outpath)
+	m.ozip.zipentrytofile(m.entryindex, m.outpath)
 
 To extract one of the entries to a variable:
 
