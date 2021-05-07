@@ -14,4 +14,4 @@ Returns a _libzip object
 
 ### Remarks
 
-When the _libzip object is destroyed, the zipfile is closed.
+When the _libzip object is destroyed, the file is closed and all the resources are released, even if m.ozip.zipclose() is not called.
