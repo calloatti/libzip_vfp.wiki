@@ -1,0 +1,12 @@
+Reading a zip file
+
+m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
+
+Parameters
+
+zipfilename: Name of the zip file on disk
+zippasword: Password of the zip file (optional)
+
+Return value
+
+Returns a _libzip object
