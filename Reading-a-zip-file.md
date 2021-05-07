@@ -4,10 +4,10 @@ Note: all entry names in the zip file use `/` instead of `\`. All FoxPro functio
 
 The returned object class is _libzip
 
-The eindex[n], ename[n], epath[n] and entries properties are set as soon as the zip file is opened.
+The eindex[n], ename[n], epath[n], eisdirectory[n] and entries properties are set as soon as the zip file is opened.
 
 	for m.lnx = 1 to m.ozip.entries
-		?m.ozip.eindex(m.lnx), m.ozip.ename(m.lnx), m.ozip.epath
+		?m.ozip.eindex(m.lnx), m.ozip.ename(m.lnx), m.ozip.epath(m.lnx), m.ozip.eisdirectory(m.lnx)
 	endfor
 
 To retrieve the rest of the properties for an entry with index n, you need to call zipentrygetstats:
