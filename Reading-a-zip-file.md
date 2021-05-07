@@ -1,9 +1,6 @@
 
 	m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
 
-[_libzipopenfile](https://github.com/calloatti/libzip_vfp/wiki/libzipopenfile)
-
-
 The returned object class is _libzip
 
 The eindex[n], ename[n], epath[n] and entries properties are set as soon as the zip file is opened.
@@ -34,3 +31,18 @@ To extract one of the entries to a memory buffer and obtain a pointer to that bu
 
 	m.bufferptr = m.ozip.zipentrytobuffer(m.entryindex)
 
+zipentrytofile, zipentrytostring and zipentrytobuffer can also use the entry name instead of an entry index as a parameter. 
+
+In that case zipnamelocate(.t., .f.) is used internally to get the entry index.
+
+	nindex = m.ozip.zipnamelocate(entryname, ignorecase, ignoredir)
+
+ignorecase: t/f Ignore case distinctions.
+
+ignoredir: t/f Ignores directory part of the entry name.
+
+To close the zip file:
+
+	m.ozip.zipclose()
+
+You can reuse the ozip object to open another zip file, it will close the previously opened zip file if one was open.
