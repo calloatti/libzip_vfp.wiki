@@ -1,4 +1,4 @@
-Note: all entry names in the zip file use "/" instead of "\". All FoxPro functions dealing with paths accept "/" in paths or filenames.
+Note: all entry names in the zip file use `/` instead of `\`. All FoxPro functions dealing with paths accept `/` in paths of filenames.
 
 	m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
 
