@@ -1,4 +1,3 @@
-# Reading a zip file
 
 	m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
 
