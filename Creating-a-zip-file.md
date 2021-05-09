@@ -32,7 +32,7 @@ The memory allocated will also be released when closing the zip file.
 
 ### To add a directory entry to the zip file:
 
-	_libzipadddir(System32\somedirectory\anothersubdirectory\yetanotherdirectory)
+	_libzipadddir('System32\somedirectory\anothersubdirectory\yetanotherdirectory')
 
 This is only used to add empty directories to the zip file, there is no need to add directories that will be used to store files, this will be done automatically when closing the zip file.
 
