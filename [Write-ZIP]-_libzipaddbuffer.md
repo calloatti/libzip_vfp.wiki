@@ -18,6 +18,6 @@ None
 
 ### Remarks
 
-When `_libzipclose()` is called, the memory pointer are released. `_ziplibfreebuffer(pbuffer)` can also be used.
+When `_libzipclose()` is called, the memory pointer buffer is released. `_ziplibfreebuffer(pbuffer)` can also be used.
 
 pbuffer will usually be obtained by calling the `zipentrytobuffer` method of a libzip object
