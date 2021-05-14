@@ -1,5 +1,7 @@
 Adds a new entry to the zip file from a file on disk.
 
+    _libzipaddfile(psfilepath, pzfilepath)
+
 ### Example
 
     _libzipnew()
@@ -8,7 +10,7 @@ Adds a new entry to the zip file from a file on disk.
 
 ### Parameters
 
-pblobdata: character or binary variable that contains the file data
+psfilepath: name of the file on disk
 
 pzfilepath: path of the entry in the zip file
 
