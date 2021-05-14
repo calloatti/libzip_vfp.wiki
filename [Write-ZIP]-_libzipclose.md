@@ -1,6 +1,6 @@
 End the process of creating a zip file and actually creates the zip file on disk
 
-_libzipclose(pzipfilename, [pzippassword], [pzipdatetime], [puseprogress]
+    _libzipclose(pzipfilename, [pzippassword], [pzipdatetime], [puseprogress]
 
 ### Example
 
