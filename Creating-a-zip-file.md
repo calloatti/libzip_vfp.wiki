@@ -4,7 +4,7 @@
 
 This creates a cursor named `_libzip_temp`
 
-### To create a new entry from a file to the zip file:
+### To add a new entry from a file to the zip file:
 
 	_libzipaddfile(sfilepath, zfilepath)
 
@@ -18,13 +18,13 @@ To aid in converting a path on disk to a path on the zipfile, you can use _libzi
 
 returns `'System32\ActivationManager.dll'`
 
-### To create a new entry from a string of characters or binary data:
+### To add a new entry from a string of characters or binary data:
 
 	_libzipaddblob(pblobdata, pzfilepath)
 
 This will allocate memory, copy the data, and store the pointer in the _libzip_temp table. This memory will be released when closing the zip file.
 
-### To create a new entry from a pointer to some data in memory:
+### To add a new entry from a pointer to some data in memory:
 
 	_libzipaddbuffer(pbuffer, pzfilepath)
 
