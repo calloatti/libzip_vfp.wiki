@@ -23,6 +23,10 @@ puseprogress: Pass .T. to call `_libzipprogress` periodically while the zip file
 
 Returns an object with 2 properties: "result" and "resultstr". result will be 0 if the zip was created successfully. resultstr will contain a description of the numeric result code.
 
+### Code
+
+https://github.com/calloatti/libzip_vfp/blob/main/source/_libzipclose.prg
+
 ### Remarks
 
 If you want to pass puseprogress = .T. without setting a zip password or a datetime override, then use `''` for pzippassword and pzipdatetime.
