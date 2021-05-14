@@ -4,14 +4,20 @@ _libzipclose(pzipfilename, [pzippassword], [pzipdatetime], [puseprogress]
 
 ### Example
 
-    _libzipnew()
+    m.ores = _libzipclose(m.zipname, m.zippassword, m.zipdatetime, m.useprogress)
+
+    ?'_LIBZIPCLOSE RETURN VALUE: ', m.ores.result
+    ?'_LIBZIPCLOSE RETURN STRING:', m.ores.resultstr
     
 ### Parameters
 
-pzipfilename  
-pzippassword  
-pzipdatetime  
-puseprogress  
+pzipfilename: Name of the zip file on disk
+
+pzippassword: Password of the zip file (optional)
+  
+pzipdatetime: a datetime value that overrides the original last modified, created and last accessed datetimes, setting all entries datetimes to this value.
+
+puseprogress: Pass .T. to call `_libzipprogress` periodically while the zip file is being created.
 
 ### Return value
 
@@ -19,4 +25,4 @@ Returns an object with 2 properties: "result" and "resultstr". result will be 0 
 
 ### Remarks
 
-TODO
+If you want to pass puseprogress = .T. without setting a zip password or a datetime override, then use '' for pzippassword and pzipdatetime.
