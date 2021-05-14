@@ -14,7 +14,8 @@ You can open zip files located inside a zip file this way:
 
     m.ozip2.zipclose()
 
-    *!* When using m.buffer with _libzipopenbuffer, the buffer is released when calling zipclose or the libzip objects gets destroyed.
+    *!* When using m.buffer with _libzipopenbuffer, the buffer is released when calling 
+    *!* zipclose or the libzip objects gets destroyed.
 
 The pointer returned by zipentrytobuffer can also be released by:
 
