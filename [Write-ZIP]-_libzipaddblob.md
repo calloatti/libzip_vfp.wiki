@@ -1,4 +1,4 @@
-Adds a string of data as a new entry in a zip file
+Adds a new entry in a zip file from a character/binary variable.
 
 ### Example
 
