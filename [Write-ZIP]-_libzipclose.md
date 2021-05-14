@@ -25,4 +25,4 @@ Returns an object with 2 properties: "result" and "resultstr". result will be 0 
 
 ### Remarks
 
-If you want to pass puseprogress = .T. without setting a zip password or a datetime override, then use '' for pzippassword and pzipdatetime.
+If you want to pass puseprogress = .T. without setting a zip password or a datetime override, then use `''` for pzippassword and pzipdatetime.
