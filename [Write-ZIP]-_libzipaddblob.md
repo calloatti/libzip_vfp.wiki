@@ -6,7 +6,7 @@ Adds a new entry to the zip file from a character/binary variable.
 
     _libzipnew()
     
-    _blobdata = 'This is the contents of the file'
+    m.blobdata = 'This is the contents of the file'
     
     _libzipaddblob(m.blobdata, 'thisisatextfile.txt')
 
