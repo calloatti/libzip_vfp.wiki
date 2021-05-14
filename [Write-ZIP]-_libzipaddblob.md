@@ -1,10 +1,14 @@
 Adds a new entry to the zip file from a character/binary variable.
 
+    _libzipaddblob(m.pblobdata, m.pzfilepath)
+
 ### Example
 
     _libzipnew()
     
-    _libzipaddblob(m.blobdata, m.zfilepath)
+    _blobdata = 'This is the contents of the file'
+    
+    _libzipaddblob(m.blobdata, 'thisisatextfile.txt')
 
 ### Parameters
 
