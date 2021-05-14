@@ -10,7 +10,7 @@ Adds a string of data as a new entry in a zip file
 
 pblobdata: character or binary variable that contains the file data
 
-pzfilepath: path fo the entry in the zip file
+pzfilepath: path of the entry in the zip file
 
 ### Return value
 
