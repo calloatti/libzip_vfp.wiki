@@ -1,6 +1,14 @@
 Adds a new entry to the zip file from a memory pointer
 
+    _libzipaddbuffer(m.buffer, m.zfilepath)
+
 ### Example
+
+    m.ozip = _libzipopenfile(m.zipfilename)
+
+    m.buffer = m.ozip.zipentrytobuffer(1)
+
+    m.ozip.close()
 
     _libzipnew()
     
