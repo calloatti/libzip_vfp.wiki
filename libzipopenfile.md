@@ -1,4 +1,6 @@
-### Opens a zip file for reading
+Opens a zip file for reading
+
+### Example
 
 	m.ozip = _libzipopenfile(m.zipfilename, [m.zippassword])
 
